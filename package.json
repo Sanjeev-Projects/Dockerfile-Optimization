@@ -1,0 +1,15 @@
+{
+  "name": "dockerfile-optimization-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small HTTP service for Docker image optimization and tag rollback exercises",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "test": "npm run build && node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "typescript": "^5.8.3"
+  }
+}

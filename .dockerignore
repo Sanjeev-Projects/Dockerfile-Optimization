@@ -1,0 +1,15 @@
+.git
+.github
+.dockerignore
+.gitignore
+node_modules
+dist
+coverage
+tests
+scripts
+.env
+.env.*
+*.log
+README.md
+Dockerfile*
+package-lock.json.backup
